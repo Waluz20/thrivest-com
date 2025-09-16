@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Thrivest</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+  <header class="bg-white shadow p-4 flex justify-between">
+    <div class="font-bold text-xl text-blue-600">Thrivest</div>
+    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">Log out</button>
+  </header>
+  <main class="p-6">
+    <h1 class="text-2xl font-bold mb-6">Welcome, Alex</h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <p class="text-lg">Account balance</p>
+        <p class="text-3xl font-bold">$28,350.00</p>
+        <p class="text-lg mt-2">Total gains: <span class="font-bold">$3,458.00</span></p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="font-semibold mb-4">Account growth</h2>
+        <canvas id="roiChart"></canvas>
+      </div>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow mt-6">
+      <h2 class="font-semibold mb-4">Watchlist</h2>
+      <ul id="watchlist" class="space-y-2"></ul>
+    </div>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
